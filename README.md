@@ -58,13 +58,4 @@
 ▸ Performance engineering — measuring before optimizing
 ```
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jessicaj06&show_icons=true&hide_border=true&bg_color=05060a&title_color=76b900&icon_color=22d3ee&text_color=e7ebf3" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jessicaj06&layout=compact&hide_border=true&bg_color=05060a&title_color=76b900&text_color=e7ebf3" alt="Top languages" />
-</p>
-
----
-
 <p align="center"><i>⚡ Built with curiosity and a lot of <code>nvcc</code>.</i></p>
