@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=jessicaj06&style=flat-square&color=76b900&label=Profile+views" alt="Profile views" />
+</p>
+
 <h1 align="center">Hi, I'm Jessica Jong 👋</h1>
 
 <p align="center">
